@@ -6,6 +6,9 @@
 # Dependencies
 node_modules/
 
+# Folders sencibilitys
+database/
+
 # Lavalink / moonlink runtime cache
 .moonlink/
 
@@ -21,3 +24,4 @@ npm-debug.log*
 
 # Files external to the project
 package-lock.json
+*.zip

@@ -34,21 +34,21 @@
   },
   "homepage": "https://github.com/choco-latito29/discord-bot-tutorial#readme",
   "engines": {
-    "node": ">=24.0.0"
+    "node": ">=24.x.x"
   },
   "private": true,
   "dependencies": {
-    "canvas": "^3.2.3",
+    "canvas": "^3.2.5",
     "discord.js": "^14.28.1",
     "dotenv": "^18.0.10",
     "moonlink.js": "^5.2.0"
   },
-  "allowScripts": {
-    "canvas@3.2.3": true
-  },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0"
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
+  },
+  "allowScripts": {
+    "canvas@3.2.5": true
   }
 }

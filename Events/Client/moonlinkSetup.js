@@ -6,9 +6,9 @@ module.exports = (client) => {
   const nodes = [
     {
       identifier: "LAVALINK FREE SERVICE", // Identifierd for console the lavalink
-      host: "lavalinkv4.serenetia.com", // HostName to lavalink connect
+      host: "lavalink.naig.me", // HostName to lavalink connect
       port: 443, // Port connect server Lavalink
-      password: "https://seretia.link/discord", // ⚠️ Lavalink password connect sencibility secret
+      password: "naig1229", // ⚠️ Lavalink password connect sencibility secret
       secure: true, // true = use wss:// (required for port 443)
       retryAmount: 10, // how many times to retry connecting before giving up
       retryDelay: 5000, // ms between reconnect attempts
@@ -42,7 +42,9 @@ module.exports = (client) => {
   });
 
   client.manager.on("nodeConnected", (node) => {
-    console.info(`[LAVALINK] Node connected: ${node.identifier}`);
+    console.info(
+      `[LAVALINK] Node connected: ${node.identifier} session=${node.sessionId}`,
+    );
   });
 
   client.manager.on("nodeReconnect", (node) => {
@@ -53,6 +55,16 @@ module.exports = (client) => {
     console.info(
       `[LAVALINK] Error on ${node.identifier}: ${error?.message || error}`,
     );
+  });
+
+  client.manager.on("nodeDisconnect", (node, code, reason) => {
+    console.info(
+      `[LAVALINK] Disconnected ${node.identifier}: ${code} ${reason}`,
+    );
+  });
+
+  client.manager.on("nodeClose", (node, code, reason) => {
+    console.info(`[LAVALINK] Closed ${node.identifier}: ${code} ${reason}`);
   });
 
   client.manager.init(client.user.id); // must run after the client is ready
