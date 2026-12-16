@@ -26,13 +26,13 @@
     "lavalink"
   ],
   "type": "commonjs",
-  "author": "choco-latito29",
+  "author": "chococao29",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/choco-latito29/discord-bot-tutorial.git"
+    "url": "git+https://github.com/chococao29/discord-bot-tutorial.git"
   },
-  "homepage": "https://github.com/choco-latito29/discord-bot-tutorial#readme",
+  "homepage": "https://github.com/chococao29/discord-bot-tutorial#readme",
   "engines": {
     "node": ">=24.x.x"
   },

@@ -5,14 +5,14 @@ A modular Discord bot built with **Discord.js v14** and **Node.js**.
 ⚡ Slash commands · 📋 Guild event logging · 🎭 Automated role assignment
 
 [![Deploy on Bot-Hosting.net](https://img.shields.io/badge/Deploy-Bot--Hosting.net-orange?logo=discord&logoColor=white)](https://bot-hosting.net/templates/discord-tutorial-2026)
-[![License: MIT](https://img.shields.io/github/license/choco-latito29/discord-bot-tutorial)](./LICENSE)
+[![License: MIT](https://img.shields.io/github/license/chococao29/discord-bot-tutorial)](./LICENSE)
 [![discord.js](https://img.shields.io/badge/discord.js-v14-5865F2?logo=discord&logoColor=white)](https://discord.js.org)
 [![Node.js](https://img.shields.io/badge/node-24-339933?logo=node.js&logoColor=white)](https://nodejs.org)
-[![Lint](https://img.shields.io/github/actions/workflow/status/choco-latito29/discord-bot-tutorial/lint.yml?label=lint&logo=eslint)](./.github/workflows/lint.yml)
-[![Validate](https://img.shields.io/github/actions/workflow/status/choco-latito29/discord-bot-tutorial/validate.yml?label=validate&logo=githubactions&logoColor=white)](./.github/workflows/validate.yml)
-[![GitHub stars](https://img.shields.io/github/stars/choco-latito29/discord-bot-tutorial?style=flat&logo=github)](https://github.com/choco-latito29/discord-bot-tutorial/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/choco-latito29/discord-bot-tutorial)](https://github.com/choco-latito29/discord-bot-tutorial/commits/main)
-[![Repo size](https://img.shields.io/github/repo-size/choco-latito29/discord-bot-tutorial)](https://github.com/choco-latito29/discord-bot-tutorial)
+[![Lint](https://img.shields.io/github/actions/workflow/status/chococao29/discord-bot-tutorial/lint.yml?label=lint&logo=eslint)](./.github/workflows/lint.yml)
+[![Validate](https://img.shields.io/github/actions/workflow/status/chococao29/discord-bot-tutorial/validate.yml?label=validate&logo=githubactions&logoColor=white)](./.github/workflows/validate.yml)
+[![GitHub stars](https://img.shields.io/github/stars/chococao29/discord-bot-tutorial?style=flat&logo=github)](https://github.com/chococao29/discord-bot-tutorial/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/chococao29/discord-bot-tutorial)](https://github.com/chococao29/discord-bot-tutorial/commits/main)
+[![Repo size](https://img.shields.io/github/repo-size/chococao29/discord-bot-tutorial)](https://github.com/chococao29/discord-bot-tutorial)
 [![Support Server](https://img.shields.io/badge/Support-Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/smp7hwrXr4)
 
 ## 🧠 About
@@ -52,7 +52,7 @@ Want to try it without setting it up locally? Deploy it in one click as a commun
 **1.** Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/choco-latito29/discord-bot-tutorial.git
+git clone https://github.com/chococao29/discord-bot-tutorial.git
 
 cd discord-bot-tutorial
 
