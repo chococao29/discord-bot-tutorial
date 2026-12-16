@@ -27,8 +27,8 @@ This project is a hands-on Discord bot built to learn `discord.js` v14 in practi
 Want to try it without setting it up locally? Deploy it in one click as a community template on Bot-Hosting.net:
 
 [![Deploy on Bot-Hosting.net](https://img.shields.io/badge/Deploy-Bot--Hosting.net-orange?logo=discord&logoColor=white)](https://bot-hosting.net/templates/discord-tutorial-2026)
-[![Deployments](https://img.shields.io/badge/deployments-2.952-brightgreen)](https://bot-hosting.net/templates/discord-tutorial-2026)
-[![Views](https://img.shields.io/badge/views-547-blue)](https://bot-hosting.net/templates/discord-tutorial-2026)
+[![Deployments](https://img.shields.io/badge/deployments-+4K-brightgreen)](https://bot-hosting.net/templates/discord-tutorial-2026)
+[![Views](https://img.shields.io/badge/views-+600-blue)](https://bot-hosting.net/templates/discord-tutorial-2026)
 [![Community Template](https://img.shields.io/badge/Bot--Hosting.net-Community%20Template-blue?logo=cloudflare&logoColor=white)](https://bot-hosting.net/templates/discord-tutorial-2026)
 
 👉 **[Click here to deploy](https://bot-hosting.net/templates/discord-tutorial-2026)**
